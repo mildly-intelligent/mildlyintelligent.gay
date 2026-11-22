@@ -21,6 +21,7 @@ function renderEmojis() {
 
 	emojis.then(emojis => {
 		for (const [name, url] of Object.entries(emojis)) {
+			console.debug("setting emoji:", name, url);
 			body.innerHTML = body.innerHTML.replaceAll(`:${name}:`, `<img class="emoji" src="${url}" />`);
 		}
 	});

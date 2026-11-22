@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="/global/scripts/main.js"></script>
+    <script src="/global/scripts/emojis.js"></script>
+
+    <title>Whoops!! &ndash; mildlyintelligent.gay</title>
+  </head>
+  <body>
+    <script>renderEmojis();</script>
+
+    <h1>ClErr404: Not Found<br></h1>
+    <h2>:sho: mb gng</h2>
+    <p>
+      The file <code id="filepath"></code> does not exist
+      <script>
+        document.getElementById("filepath").innerText = window.location.pathname;
+      </script>
+    </p>
+    <p>
+      One of two things happened:<br>
+      1. You fucked up (check the URI for typos)<br>
+      or 2. I fucked up (sorry :sowwy:!)
+    </p>
+  </body>
+</html>
