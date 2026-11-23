@@ -23,6 +23,16 @@
       setTimeout(() => {
         updateWindows();
         loadBadges();
+
+        for (let windowID of window.location.hash.substr(1).split('&')) {
+          let delay = 50+Math.random()*2450;
+          console.debug(`Opening window ${windowID} after ${delay}ms`);
+
+          setTimeout(()=>{
+            console.debug("Opening window: ", windowID);
+            openWindow(windowID);
+          }, delay);
+        }
       }, 500);
     </script>
   </head>
@@ -42,6 +52,7 @@
         <window-elem id="abtme" title="about-me.docx &ndash; NotePad" width=700 icon="https://cdn.jsdelivr.net/gh/React95/React95@master/packages/icons/png/Mshtml32536_16x16_4.png">
           <p>
             <!-- If i pretend it was never said then it never did -->
+            <!-- ^ what?!? -->
             Hai hai! I'm a trans girl named Maya :comrade:. I'm a developer, artist (a lil bit), computer nerd (i use :archbtw: btw).<br>
             
             I like programming small mostly useless little things (I love shader coding the most).
@@ -51,13 +62,13 @@
             I've done a little bit of art here and there, I've never done any digital art though.
             I <i>love</i> working in charcoal (I'll have some of my stuff somewhere here) also also I'm taking painting this semester in school.<br>
 
-            I've been using linux for.. 1 and half, maybe two years now..?
+            I've been using linux for.. i think about 3 years
             I started on Ubuntu (with KDE which I still use on my PC) and then made the switch over to arch btw and then started using sway and now hyprland.<br>
             <br>
             Some fun facts about me:
             <ul indent>
               <li>I have a blåhaj named Paprika and I love her very much</li>
-              <li class="chinese">我说一点点中文。我的中文名字是林雪柳。</li>
+              <li class="chinese">我学中文在学校可是我说的不好。我的中文名字是林雪柳。这个字体很酷。</li>
               <li>I'm very nuerospicy (I have diagnosed ADHD and probably have OCD according to my therapist)</li>
               <li>Fourth thing</li>
               <li>I run for my school's cross country team (my ankle got injured so I've been out <s>most of</s> the season :pf:)<ul indent>
